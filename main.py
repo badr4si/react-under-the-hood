@@ -1,3 +1,5 @@
+import langchain
+
 def main():
     print("Hello from react-u-h!")
 
